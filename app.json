@@ -1,7 +1,7 @@
 {
   "id": "radicale",
-  "recipe": "radicale-v1",
-  "version": "3.9.2.1",
+  "recipe": "radicale-v2",
+  "version": "3.9.2.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-radicale#readme",
   "official": "https://radicale.org/",
@@ -13,21 +13,21 @@
       "auth": "Kozea and contributors",
       "descript": "Synchronize calendars and address books on your NAS using CalDAV and CardDAV.",
       "important": "Use port 19154 on a trusted network. Retrieve the initial administrator password from the protected data mount.",
-      "release_note": "Initial TOS package for Radicale 3.9.2."
+      "release_note": "Initialize application data without root privileges."
     },
     "zh-cn": {
       "name": "Radicale",
       "auth": "Kozea 及贡献者",
       "descript": "通过 CalDAV 和 CardDAV 在 NAS 上同步日历与通讯录。",
       "important": "请在可信网络使用 19154 端口，从受保护的数据挂载目录读取初始密码。",
-      "release_note": "Radicale 3.9.2 的首个 TOS 安装包。"
+      "release_note": "以非 root 身份初始化应用数据。"
     },
     "zh-hk": {
       "name": "Radicale",
       "auth": "Kozea 及貢獻者",
       "descript": "透過 CalDAV 和 CardDAV 在 NAS 上同步行事曆和通訊錄。",
       "important": "請在可信網絡使用 19154 連接埠，從受保護的資料掛載目錄讀取初始密碼。",
-      "release_note": "Radicale 3.9.2 的首個 TOS 安裝套件。"
+      "release_note": "以非 root 身份初始化應用資料。"
     }
   }
 }
